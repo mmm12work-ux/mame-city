@@ -9,3 +9,9 @@
 
 このリポジトリにはゲームの公開用ファイルだけが入っています。
 無断での転載・改変・再配布はできません(All rights reserved)。
+
+## クレジット
+
+- 3Dモデル・テクスチャ・音・プログラムは、このゲームのために自作しました
+- 使っているプログラム: three.js(MIT License)、fflate(MIT License)、Draco デコーダー(Apache License 2.0)。全文は [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)
+- 参考にしたもの: マップ作りの「ブロックを組み立てるスクリプト」は **Scratch を参考にしたパロディ**です。Scratch のプログラム・絵・キャラクターは使っておらず、Scratch 公式とは関係ありません。Scratch は、MIT メディアラボの Lifelong Kindergarten グループと協力して Scratch 財団が進めているプロジェクトです

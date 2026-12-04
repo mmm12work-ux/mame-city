@@ -2,3 +2,10 @@ Copyright (c) 2026 mmm12work-ux. All rights reserved.
 
 このリポジトリの内容(プログラム・3Dモデル・画像・音)の著作権は作者にあります。
 ブラウザで遊ぶこと以外の利用(複製・改変・再配布・別サイトへの掲載)はできません。
+
+ただし、次のほかの人が作ったプログラムは、それぞれの作者のライセンスに従います。
+ライセンスの全文は THIRD_PARTY_LICENSES.txt にあります。
+
+- three.js(index.html に同梱)— © 2010-2024 three.js authors, MIT License
+- fflate(three.js に同梱)— © 2023 Arjun Barrett, MIT License
+- Draco デコーダー(lib/draco/)— © 2016 The Draco Authors, Apache License 2.0
